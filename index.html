@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Angel Sexcure Clinic · Male Sexual Health Clinic, Vadodara</title>
+<meta name="claude:search" content="Website for Angel Sexcure Clinic, a confidential male sexual health clinic in Manjalpur, Vadodara run by Dr. Himanshu Oza. Visitors see an arched doctor portrait, floating 3D medical objects on scroll, services, review QR codes, an appointment form with WhatsApp booking, and a map. Emerald and mint medical design.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header class="fab"><a href="tel:+919426212285" style="background:#0f5a47" aria-label="Call clinic">Call</a><a href="https://wa.me/919426212285" target="_blank" rel="noopener" style="background:#1f9d5b" aria-label="WhatsApp clinic">Chat</a></header>
+
+<section id="hero" data-bg="#f8fcfa">
+ <div class="bgword" aria-hidden="true" data-d="-10">Angel</div>
+ <div class="copy">
+  <span class="badge" id="bd">MALE SEXUAL HEALTH CLINIC · VADODARA</span>
+  <h1><span class="ln"><span>Angel</span></span><span class="ln"><span>Sexcure Clinic</span></span></h1>
+  <p class="sub rv">Confidential and professional consultation for men’s sexual health concerns in Vadodara, in a respectful and private setting.</p>
+  <div class="dtag rv">Dr. Himanshu Oza — Ayu. Consultant Sexologist</div>
+  <div class="pills rv"><span>Confidential Consultation</span><span>Male Patients</span><span>11:00 AM – 8:00 PM</span><span>Manjalpur, Vadodara</span></div>
+  <div class="acts rv"><a class="btn p" href="#appointment">Book Appointment</a><a class="btn" href="tel:+919426212285">Call Now 9426212285</a><a class="btn w" href="https://wa.me/919426212285" target="_blank" rel="noopener">WhatsApp 9426212285</a></div>
+ </div>
+ <div class="stage" id="stage"><div class="halo" data-d="14"></div><div class="arch" id="arch"><img src="images/doctor.jpg" alt="Dr. Himanshu Oza seated at his desk"></div></div>
+</section>
+
+<section id="about" data-bg="#e1f4ed"><div class="about">
+ <div><h2>Care built around privacy and respect</h2><p>Every consultation at Angel Sexcure Clinic takes place in a comfortable, respectful and strictly confidential setting, so you can speak openly about personal concerns.</p>
+ <div class="card" id="doctor" style="margin-top:28px"><h3 style="font-size:30px">Dr. Himanshu Oza</h3><p style="color:var(--em);font-weight:700">Ayu. Consultant Sexologist</p><p style="margin-top:10px">Male sexual health consultation, with time to listen, ask about your history and explain the next steps clearly.</p><div class="fee">₹300/-</div><p style="margin-bottom:18px">Consultation fee, listed openly.</p><a class="btn p" href="#appointment">Book Appointment</a></div></div>
+ <div class="why tl">
+  <div class="card"><h3>Privacy</h3><p>Respectful and confidential consultation.</p></div>
+  <div class="card"><h3>Professional consultation</h3><p>Direct consultation with Dr. Himanshu Oza.</p></div>
+  <div class="card"><h3>₹300 consultation</h3><p>Transparent consultation fee listed by the clinic.</p></div>
+  <div class="card"><h3>Convenient location</h3><p>Easily accessible in Manjalpur, Vadodara.</p></div>
+ </div></div></section>
+
+<section id="services" class="dark" data-bg="#0a3d30"><h2>Consultation services</h2><p>Male patients only. Call or WhatsApp to check availability.</p>
+ <div class="grid" id="sg"></div></section>
+
+<section id="reviews" data-bg="#dff3ec"><h2>Share your experience</h2><p>Scan a code with your phone camera to leave a review.</p>
+ <div class="qrs">
+  <div class="card qr"><h3>Google Reviews</h3><img src="images/google-review.png" alt="Google review QR code"><p>Scan this QR code with your phone camera to open the Google review page and leave feedback.</p></div>
+  <div class="card qr"><h3>Justdial Reviews</h3><img src="images/justdial-review.png" alt="Justdial review QR code"><p>Scan the clinic’s Justdial review QR code to share your experience.</p></div>
+ </div></section>
+
+<section id="appointment" data-bg="#f8fcfa"><div class="book">
+ <div><h2>Request a confidential appointment</h2><p>Open 11:00 AM – 8:00 PM. Your details are used only to contact you about the appointment.</p></div>
+ <div><form id="f" novalidate>
+  <label>Patient name<input id="n" autocomplete="name" required></label>
+  <label>Phone number<input id="ph" type="tel" inputmode="tel" autocomplete="tel" required></label>
+  <label>Preferred date<input id="d" type="date" required></label>
+  <label>Preferred time (11:00 AM – 8:00 PM)<input id="t" type="time" min="11:00" max="20:00" required></label>
+  <label class="full">Consultation service<select id="s"></select></label>
+  <div class="err" id="er" role="alert"></div>
+  <button class="btn p" type="submit">Submit appointment</button>
+  <button class="btn w" type="button" id="wa">Book via WhatsApp</button>
+ </form><div id="ok" role="status"></div></div></div></section>
+
+<section id="contact" data-bg="#e1f4ed"><div class="loc">
+ <div class="card"><h2 style="font-size:38px">Find the clinic</h2>
+  <p style="margin-bottom:18px"><b>Angel Sexcure Clinic</b><br>9/Shalin Complex, Near Eva Mall, Behind Nayara Petrol Pump, Manjalpur, Baroda (Vadodara), Gujarat</p>
+  <p>Doctor: Dr. Himanshu Oza<br>Phone: <a class="l" href="tel:+919426212285">9426212285</a><br>Hours: 11:00 AM – 8:00 PM<br>Consultation fee: ₹300/-</p>
+  <div class="acts" style="margin-top:22px"><a class="btn p" id="dir" target="_blank" rel="noopener" href="#">Get Directions</a><a class="btn" href="tel:+919426212285">Call Clinic</a><a class="btn w" href="https://wa.me/919426212285" target="_blank" rel="noopener">WhatsApp</a></div></div>
+ <iframe title="Clinic map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Angel+Sexcure+Clinic+Shalin+Complex+Manjalpur+Vadodara&output=embed"></iframe></div></section>
+
+<footer><h3>Angel Sexcure Clinic</h3><p>Dr. Himanshu Oza (Ayu. Consultant Sexologist)</p>
+ <nav><a href="#about">About</a><a href="#services">Services</a><a href="#doctor">Doctor</a><a href="#appointment">Appointment</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+ <p>9/Shalin Complex, Near Eva Mall, Behind Nayara Petrol Pump, Manjalpur, Vadodara (Baroda), Gujarat<br>Phone 9426212285 · 11:00 AM – 8:00 PM</p></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/script.js"></script></body></html>
